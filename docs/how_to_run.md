@@ -17,7 +17,7 @@ jupyter notebook evaluate.ipynb
 Run all cells. The notebook downloads the 6 videos (306 MB) into `train/` and `test/`, then:
 - chooses the confidence threshold on the validation frames,
 - computes the metrics per distance band,
-- writes the example frames and demo videos to `results/`.
+- writes the distance plot, example frames and demo videos to `results/`.
 
 It reads the predictions in `data/predictions/` (made in Colab), so no GPU is needed.
 
